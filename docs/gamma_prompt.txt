@@ -1,0 +1,36 @@
+**Prompt for Gamma.app:**
+
+"Create a professional presentation in **Kazakh language** for a Diploma Project defense. The project is a mobile application called **RentEase**.
+
+**Topic:** Development of a mobile application for searching and renting real estate.
+
+**Project Description:**
+RentEase is a cross-platform mobile application developed using **Flutter** and **Node.js**. It solves the problem of inefficient communication between landlords and tenants and modernizes the rental market.
+
+**Key Features to Cover:**
+1.  **Authentication:** Secure login, registration, and password recovery.
+2.  **Property Listings:** Advanced search and filtering by price, area, and amenities.
+3.  **Interactive Map:** Integration with Google Maps to view properties by location.
+4.  **Real-Time Chat:** Built-in messaging system using Socket.IO for instant communication.
+5.  **Landlord Features:** Ability to add properties, upload photos, and manage listings.
+6.  **Reviews & Ratings:** System for users to rate properties and landlords.
+7.  **Admin Panel:** Web-based panel for managing users and content.
+8.  **Design:** Modern UI with support for Dark and Light themes.
+
+**Technical Stack:**
+*   **Frontend:** Flutter (Dart), Provider (State Management).
+*   **Backend:** Node.js, Express.
+*   **Database:** (Mention your DB if known, e.g., MongoDB/PostgreSQL, otherwise generic 'Database').
+*   **External APIs:** Google Maps API.
+
+**Structure of the Presentation:**
+1.  **Title Slide:** Project Name (RentEase), Author, and Supervisor.
+2.  **Introduction:** Relevance of the topic and current market problems.
+3.  **Goal & Objectives:** creating a user-friendly platform.
+4.  **System Architecture:** Brief overview of Frontend and Backend interaction.
+5.  **Key Functionality:** Screenshots and descriptions of the main screens (Home, Map, Chat, Add Property).
+6.  **Demonstration:** (Placeholder for live demo).
+7.  **Conclusion:** Results achieved and future development plans.
+
+**Style:** Professional, Academic, Clean.
+**Language:** The entire presentation text must be in **Kazakh**."
